@@ -11,7 +11,7 @@ If the project's own design rules conflict with these, follow the project.
 
 ## Text
 
-- Delete all text the user can act without. Don't over-explain, especially with sublabels.
+- Delete any text the user doesn't need in order to act. Don't over-explain, especially with sublabels.
 - Use words customers understand, with one term per concept on every surface. Don't leak codebase details or tech jargon into the UI unless the tech jargon is important to the product.
 - Put helpful but secondary explanations in tooltips, not directly on the page as sublabels or walls of text.
 - Show each fact once per page.
