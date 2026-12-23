@@ -12,7 +12,7 @@ If the project's own design rules conflict with these, follow the project.
 ## Text
 
 - Delete all text the user can act without. Don't over-explain, especially with sublabels.
-- Use words customers understand, with one term per concept on every surface. Don't leak codebase details or tech jargon into the UI.
+- Use words customers understand, with one term per concept on every surface. Don't leak codebase details or tech jargon into the UI unless the tech jargon is important to the product.
 - Put helpful but secondary explanations in tooltips, not directly on the page as sublabels or walls of text.
 - Show each fact once per page.
 - HTML inputs only need 1 label. Don't add a sublabel except when displaying an error.
@@ -31,7 +31,9 @@ If the project's own design rules conflict with these, follow the project.
 - Use color only for meaning.
 - No glows, gradients, pulsing dots, or decorative icons.
 - Never use sparkle icons (such as `IconSparkles`). Pick an icon that matches the meaning.
-- Hide a section that doesn't apply. Show an empty state with a CTA only when the user can add the missing data.
+- Hide a section that doesn't apply. Show an empty state with a CTA only when the user can add the missing data. If the empty state is valuable to nudge users to use a feature or upsell, it's fine to leave it.
+- An empty state says what the user will get from the feature.
+- Upsell, cross-sell, and promotional UI is an exception: it can use color, repeat a CTA, and show before the user can act on it. Don't hide locked features.
 
 ## Layout
 
@@ -63,6 +65,6 @@ If the project's own design rules conflict with these, follow the project.
 ## Process
 
 - For a large redesign, draw about 3 structurally different options in a design tool (Paper, Figma, Subframe) if one is available, then wait for a choice before coding.
-- Study Mobbin or an alternative to find inspiration and best practices.
+- If there are any helpful design MCPs installed, then use those to do product research.
 - Critique your own screen, then delete more, before showing it.
 - When removing UI, clean up any obsolete plumbing and zombie code.
