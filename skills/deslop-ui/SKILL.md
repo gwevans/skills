@@ -28,7 +28,7 @@ If the project's own design rules conflict with these, follow the project.
 - Use the fewest borders possible, and never nest them.
 - Never use a colored left border as an accent.
 - Use a badge only for an exception the user must notice, never for the default case or plain metadata.
-- Use color only for meaning.
+- Use color only for meaning. Build hierarchy with type size and weight first.
 - No glows, gradients, pulsing dots, or decorative icons.
 - Never use sparkle icons (such as `IconSparkles`). Pick an icon that matches the meaning.
 - Hide a section that doesn't apply. Show an empty state with a CTA only when the user can add the missing data. If the empty state is valuable to nudge users to use a feature or upsell, it's fine to leave it.
@@ -41,7 +41,9 @@ If the project's own design rules conflict with these, follow the project.
 - Put each control next to the thing it changes.
 - Keep the main content above the fold on a 14-inch laptop, and check narrow widths.
 - Give each view one dominant element.
-- Use the project's shared page container if it has one. Inside it, use the available width before wrapping or truncating, and don't add extra max widths to text.
+- Use the project's shared page container if it has one. Inside it, use the available width before wrapping or truncating, and don't add extra max widths to text. Short forms and standalone cards may cap their width.
+- Put padding on the parent instead of on each child.
+- Pick one alignment per section.
 - Align items exactly, and give sibling controls the same size.
 - No layout shift: reserve space for loading, hover, and selected states, and never change font weight on selection.
 
