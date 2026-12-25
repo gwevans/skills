@@ -65,7 +65,6 @@ If the project's own design rules conflict with these, follow the project.
 - Reuse the existing component, and apply each change to all sibling pages.
 - Keep pages simple but not bland, with one strong visual anchor.
 - Show logos instead of words whenever possible for brands, dependencies, and integrations.
-- Use a small, consistent type scale per view. Don't give each element its own font size.
 - Use monospace only for literal machine text (code, commands, IDs). Dropdown and menu options use the body font.
 - Draw charts with straight lines and square marks. Always show isolated points.
 
