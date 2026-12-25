@@ -20,6 +20,8 @@ If the project's own design rules conflict with these, follow the project.
 - Buttons name the exact action ("Create X", not "Submit").
 - No eyebrow labels, zero-padded numbering ("01", "02"), or all caps.
 - Never join words with separator characters (`word · word`, `a | b`). Use a layout that fits the content.
+- Don't use decorative or unusual characters such as `¶` or `§` in headings or lists.
+- Don't invent placeholder metrics or stats such as "6,545+ happy customers" or "7x faster". Show real data or the actual product UI.
 
 ## Less UI
 
@@ -31,6 +33,7 @@ If the project's own design rules conflict with these, follow the project.
 - Use color only for meaning. Build hierarchy with type size and weight first.
 - No glows, gradients, pulsing dots, or decorative icons.
 - Never use sparkle icons (such as `IconSparkles`). Pick an icon that matches the meaning.
+- Don't use emojis (such as 💸, 🔥, or ⚙️) as UI or navigation icons. Use a consistent icon set.
 - Hide a section that doesn't apply. Show an empty state with a CTA only when the user can add the missing data. If the empty state is valuable to nudge users to use a feature or upsell, it's fine to leave it.
 - An empty state says what the user will get from the feature.
 - Upsell, cross-sell, and promotional UI is an exception: it can use color, repeat a CTA, and show before the user can act on it. Don't hide locked features.
@@ -45,6 +48,7 @@ If the project's own design rules conflict with these, follow the project.
 - Put padding on the parent instead of on each child.
 - Pick one alignment per section.
 - Align items exactly, and give sibling controls the same size.
+- Hide or style default OS scrollbars on inner lists and containers.
 - No layout shift: reserve space for loading, hover, and selected states, and never change font weight on selection.
 
 ## Behavior
@@ -61,6 +65,7 @@ If the project's own design rules conflict with these, follow the project.
 - Reuse the existing component, and apply each change to all sibling pages.
 - Keep pages simple but not bland, with one strong visual anchor.
 - Show logos instead of words whenever possible for brands, dependencies, and integrations.
+- Use a small, consistent type scale per view. Don't give each element its own font size.
 - Use monospace only for literal machine text (code, commands, IDs). Dropdown and menu options use the body font.
 - Draw charts with straight lines and square marks. Always show isolated points.
 
