@@ -28,9 +28,11 @@ If the project's own design rules conflict with these, follow the project.
 - Be as minimal as reasonably possible. A page shouldn't feel busy or overwhelm the user.
 - Delete low-value data: unnecessary counts or timestamps, KPI tiles, and share bars, unless the user can act on them.
 - Use the fewest borders possible, and never nest them.
+- Don't repeat a bordered input in every table row. Show the value as text with a caret, and draw the border on hover and focus.
 - Never use a colored left border as an accent.
 - Use a badge only for an exception the user must notice, never for the default case or plain metadata.
 - Use color only for meaning. Build hierarchy with type size and weight first.
+- Keep routine destructive actions neutral until the confirmation. A column of red "Remove" links reads as a column of errors.
 - No glows, gradients, pulsing dots, or decorative icons.
 - Never use sparkle icons (such as `IconSparkles`). Pick an icon that matches the meaning.
 - Don't use emojis (such as 💸, 🔥, or ⚙️) as UI or navigation icons. Use a consistent icon set.
@@ -48,6 +50,9 @@ If the project's own design rules conflict with these, follow the project.
 - Put padding on the parent instead of on each child.
 - Pick one alignment per section.
 - Align items exactly, and give sibling controls the same size.
+- Stacked blocks share column edges. A form above the table it adds to lines its fields up with the table's columns.
+- Size table columns to their content and give the leftover width to one column. Don't spread cells so far apart that a row's action sits far from the value it changes.
+- Never let a name, date, amount, or status wrap inside a table cell. Widen the column or truncate.
 - Hide or style default OS scrollbars on inner lists and containers.
 - No layout shift: reserve space for loading, hover, and selected states, and never change font weight on selection.
 
